@@ -63,4 +63,8 @@ Take Feedback from controller send to slave so according to our use case
     tg.addNewThread(STEPDURATION, ctx.engine)
     }
 here MASTERTHREADS is number of threads reported by MASTER node
+we can use Redis to log and store current threads in master then using redis data config set to get the Master threads
+
+[Redis](https://www.tutorialspoint.com/redis/index.htm)
+
  
