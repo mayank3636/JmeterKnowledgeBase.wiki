@@ -45,7 +45,8 @@ jmeter/src/core/org/apache/jmeter/threads/ThreadGroup.java
         return newJmThread;
  
     }
-jmeter 3.2 has a function addNewThread(int delay, StandardJMeterEngine engine)
+jmeter 3.2 has a function
+ addNewThread(int delay, StandardJMeterEngine engine)
 we can use feedback from master to add threads in realtime via slave
 here is dummy code which can be used to add threads in realtime
 JMETER JSR SAMPLER
@@ -56,10 +57,10 @@ if ( tg.numThreads < 30) {
  
 Take Feedback from controller send to slave so according to our use case
  
-JSR SAMPLER
-def tg = ctx.threadGroup
-if ( MASTERTHREADS < STEPLOAD) {
+    JSR SAMPLER
+    def tg = ctx.threadGroup
+    if ( MASTERTHREADS < STEPLOAD) {
     tg.addNewThread(STEPDURATION, ctx.engine)
-}
+    }
 here MASTERTHREADS is number of threads reported by MASTER node
  
